@@ -31,4 +31,5 @@ set Department = 'DEV'
 where Name = 'Adi';
 
 delete from Employees
-where EmpId = 4;
+where EmpId = 3;
+
